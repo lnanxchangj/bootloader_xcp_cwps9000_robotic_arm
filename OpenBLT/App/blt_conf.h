@@ -128,9 +128,9 @@
 /** \brief Configure the desired CAN baudrate. */
 #define BOOT_COM_CAN_BAUDRATE           (500000)
 /** \brief Configure CAN message ID target->host. */
-#define BOOT_COM_CAN_TX_MSG_ID          (0x7E4 | 0x80000000)
+#define BOOT_COM_CAN_TX_MSG_ID          (0x7E2 | 0x80000000)
 /** \brief Configure CAN message ID host->target. */
-#define BOOT_COM_CAN_RX_MSG_ID          (0x66A | 0x80000000)
+#define BOOT_COM_CAN_RX_MSG_ID          (0x668 | 0x80000000)
 /** \brief Select the desired CAN peripheral as a zero based index. */
 #define BOOT_COM_CAN_CHANNEL_INDEX      (0)
 
@@ -146,7 +146,7 @@
 /** \brief Configure the desired communication speed. */
 #define BOOT_COM_RS232_BAUDRATE          (115200)
 /** \brief Select the desired UART peripheral as a zero based index. */
-#define BOOT_COM_RS232_CHANNEL_INDEX     (3)
+#define BOOT_COM_RS232_CHANNEL_INDEX     (5)
 
 
 /****************************************************************************************
